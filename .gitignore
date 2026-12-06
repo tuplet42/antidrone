@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model artifacts
+*.pt
+*.pth
+*.tflite
+*.onnx
+*.engine
+*.ckpt
+*.safetensors
+
+# Datasets
+datasets/
+data/
+
+# Experiment outputs
+runs/
+wandb/
+outputs/
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
